@@ -50,17 +50,13 @@ This project was developed as part of an academic activity to demonstrate basic 
 
 <div align="center">
 
-<img src="./img/profile.jpg" width="160" style="border-radius:50%;" />
+<img src="./img/profile.jpg" width="150" style="border-radius:50%;" />
 <br/><br/>
 
 <div style="display:flex; justify-content:center; gap:20px; align-items:center;">
 
-<a href="https://facebook.com/YOUR_FACEBOOK_USERNAME">
+<a href="https://facebook.com/Kirk John Gabo">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" width="40"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40"/>
 </a>
 
 <a href="mailto:2023-8-0361@psu.palawan.edu.ph">
@@ -76,13 +72,6 @@ This project was developed as part of an academic activity to demonstrate basic 
 <br/>
 
 <div style="display:flex; justify-content:center; gap:20px; align-items:center; flex-wrap:wrap;">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/>
 
 </div>
 
