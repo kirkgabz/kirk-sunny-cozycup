@@ -23,7 +23,7 @@ Cozy Cup Cafe is a simple and user-friendly café website designed to showcase m
 <div style="display:inline-block; margin:20px; text-align:center; vertical-align: top;">
   <img src="img/web2.png" width="150" style="border: 1px solid #ddd; padding: 4px;" />
   <br/>
-  <em>Menu page.</em>
+  <em>Menu page for Cozy-cup Cafe.</em>
 </div>
 
 <div style="display:inline-block; margin:20px; text-align:center; vertical-align: top;">
